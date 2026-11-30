@@ -8,89 +8,89 @@ Independent sample: 18,025 Wikidata companies resolved, 2972 on a system the dir
 
 | Hiring system | Ours (live + dormant) | Estimate | Ours / estimate | Sample boards | Already had | Sample coverage | Listed only by restricted sources |
 |---|---|---|---|---|---|---|---|
-| greenhouse | 9,949 | 10,540 | 94% | 191 | 188 | 98% | 150 |
-| lever | 2,915 | 2,966 | 98% | 42 | 42 | 100% | 61 |
-| ashby | 5,010 | 5,284 | 95% | 42 | 42 | 100% | 86 |
-| smartrecruiters | 13,196 | 13,603 | 97% | 48 | 47 | 98% | 0 |
-| workday | 8,256 | 8,914 | 93% | 783 | 777 | 99% | 5,951 |
-| workable | 15,634 | 29,830 | 52% | 34 | 34 | 100% | 0 |
-| recruitee | 4,821 | 5,481 | 88% | 19 | 17 | 89% | 0 |
-| personio | 5,584 | 5,790 | 96% | 12 | 12 | 100% | 0 |
-| bamboohr | 18,705 | 20,778 | 90% | 37 | 36 | 97% | 0 |
-| breezy | 6,277 | 8,370 | 75% | 15 | 15 | 100% | 0 |
-| successfactors | 2,168 | 2,457 | 88% | 346 | 27 | 8% | 0 |
-| teamtailor | 6,514 | 11,783 | 55% | 116 | 66 | 57% | 0 |
-| comeet | 723 | 775 | 93% | 14 | 14 | 100% | 0 |
-| oracle | 1,309 | 1,361 | 96% | 177 | 174 | 98% | 0 |
-| icims | 3,660 | 4,045 | 90% | 93 | 79 | 85% | 0 |
-| taleo | 336 | 355 | 95% | 16 | 16 | 100% | 0 |
-| jobvite | 1,763 | 2,765 | 64% | 14 | 14 | 100% | 0 |
-| pinpoint | 2,210 | 2,405 | 92% | 11 | 10 | 91% | 0 |
-| rippling | 3,446 | 4,034 | 85% | 12 | 12 | 100% | 0 |
-| jazzhr | 8,178 | 9,171 | 89% | 18 | 18 | 100% | 0 |
-| zoho | 3,857 | 20,933 | 18% | 3 | 2 | 67% | 0 |
-| hibob | 539 | 661 | 82% | 13 | 8 | 62% | 0 |
-| freshteam | 695 | 1,738 | 40% | 0 | 0 | – | 0 |
-| join | 34,300 | 68,109 | 50% | 0 | 0 | – | 0 |
-| paylocity | 15,441 | 18,178 | 85% | 28 | 25 | 89% | 0 |
-| paycom | 10,842 | 14,758 | 73% | 10 | 9 | 90% | 0 |
-| hireology | 4,870 | 16,860 | 29% | 0 | 0 | – | 0 |
-| ukg | 3,050 | 3,722 | 82% | 77 | 76 | 99% | 0 |
-| eightfold | 117 | 132 | 89% | 21 | 21 | 100% | 0 |
-| phenom | 335 | 563 | 60% | 0 | 0 | – | 0 |
-| careerplug | 7,000 | 110,461 | 6% | 5 | 5 | 100% | 0 |
-| dayforce | 1,937 | 2,138 | 91% | 28 | 27 | 96% | 0 |
-| adp | 6,169 | 11,858 | 52% | 68 | 41 | 60% | 0 |
-| applicantpro | 6,268 | 16,161 | 39% | 14 | 14 | 100% | 0 |
+| greenhouse | 10,013 | 10,628 | 94% | 191 | 188 | 98% | 148 |
+| lever | 2,915 | 2,973 | 98% | 42 | 42 | 100% | 61 |
+| ashby | 5,059 | 5,333 | 95% | 42 | 42 | 100% | 81 |
+| smartrecruiters | 13,205 | 13,611 | 97% | 48 | 47 | 98% | 0 |
+| workday | 8,302 | 8,928 | 93% | 783 | 779 | 99% | 5,895 |
+| workable | 15,872 | 28,561 | 56% | 34 | 34 | 100% | 0 |
+| recruitee | 4,836 | 5,494 | 88% | 19 | 17 | 89% | 0 |
+| personio | 5,598 | 5,796 | 97% | 12 | 12 | 100% | 0 |
+| bamboohr | 18,686 | 20,661 | 90% | 37 | 37 | 100% | 0 |
+| breezy | 6,433 | 8,604 | 75% | 15 | 15 | 100% | 0 |
+| successfactors | 2,209 | 2,556 | 86% | 346 | 37 | 11% | 0 |
+| teamtailor | 6,632 | 11,637 | 57% | 116 | 66 | 57% | 0 |
+| comeet | 729 | 780 | 93% | 14 | 14 | 100% | 0 |
+| oracle | 1,318 | 1,370 | 96% | 177 | 174 | 98% | 0 |
+| icims | 3,897 | 4,317 | 90% | 93 | 82 | 88% | 0 |
+| taleo | 388 | 426 | 91% | 16 | 16 | 100% | 0 |
+| jobvite | 1,777 | 2,696 | 66% | 14 | 14 | 100% | 0 |
+| pinpoint | 2,212 | 2,407 | 92% | 11 | 10 | 91% | 0 |
+| rippling | 3,474 | 4,077 | 85% | 12 | 12 | 100% | 0 |
+| jazzhr | 8,179 | 9,173 | 89% | 18 | 18 | 100% | 0 |
+| zoho | 3,922 | 19,536 | 20% | 3 | 2 | 67% | 0 |
+| hibob | 542 | 660 | 82% | 13 | 8 | 62% | 0 |
+| freshteam | 715 | 1,753 | 41% | 0 | 0 | – | 0 |
+| join | 34,023 | 66,271 | 51% | 0 | 0 | – | 0 |
+| paylocity | 15,750 | 18,606 | 85% | 28 | 28 | 100% | 0 |
+| paycom | 10,924 | 14,752 | 74% | 10 | 9 | 90% | 0 |
+| hireology | 5,227 | 11,688 | 45% | 0 | 0 | – | 0 |
+| ukg | 3,125 | 3,791 | 82% | 77 | 76 | 99% | 0 |
+| eightfold | 118 | 134 | 88% | 21 | 21 | 100% | 0 |
+| phenom | 340 | 568 | 60% | 0 | 0 | – | 0 |
+| careerplug | 7,030 | 103,973 | 7% | 5 | 5 | 100% | 0 |
+| dayforce | 1,960 | 2,124 | 92% | 28 | 28 | 100% | 0 |
+| adp | 6,745 | 12,672 | 53% | 68 | 42 | 62% | 0 |
+| applicantpro | 6,328 | 14,109 | 45% | 14 | 14 | 100% | 0 |
 | paycor | 2,444 | 1,492,675 | 0% | 9 | 7 | 78% | 0 |
-| hiringthing | 1,497 | 20,024 | 7% | 2 | 0 | 0% | 0 |
-| manatal | 2,798 | 8,168 | 34% | 7 | 5 | 71% | 0 |
-| trakstar | 774 | 2,707 | 29% | 2 | 2 | 100% | 0 |
-| factorial | 1,009 | 3,310 | 30% | 7 | 5 | 71% | 0 |
-| gem | 617 | 711 | 87% | 0 | 0 | – | 0 |
-| hrmdirect | 1,392 | 3,720 | 37% | 6 | 6 | 100% | 0 |
-| softgarden | 1,298 | 5,428 | 24% | 14 | 9 | 64% | 0 |
-| cornerstone | 570 | 609 | 94% | 25 | 25 | 100% | 0 |
-| keka | 615 | 796 | 77% | 2 | 2 | 100% | 0 |
-| taleobe | 301 | 315 | 96% | 9 | 8 | 89% | 0 |
-| jobscore | 232 | 297 | 78% | 0 | 0 | – | 0 |
-| avature | 83 | 1,703 | 5% | 12 | 12 | 100% | 0 |
-| pageup | 119 | 3,630 | 3% | 3 | 3 | 100% | 0 |
-| radancy | 24 | 24 | 100% | 0 | 0 | – | 0 |
-| oleeo | 130 | 4,323 | 3% | 7 | 7 | 100% | 0 |
+| hiringthing | 1,509 | 16,110 | 9% | 2 | 0 | 0% | 0 |
+| manatal | 2,881 | 8,222 | 35% | 7 | 5 | 71% | 0 |
+| trakstar | 792 | 2,426 | 33% | 2 | 2 | 100% | 0 |
+| factorial | 1,028 | 3,166 | 32% | 7 | 5 | 71% | 0 |
+| gem | 660 | 782 | 84% | 0 | 0 | – | 0 |
+| hrmdirect | 1,394 | 3,656 | 38% | 6 | 6 | 100% | 0 |
+| softgarden | 1,315 | 4,558 | 29% | 14 | 9 | 64% | 0 |
+| cornerstone | 589 | 626 | 94% | 25 | 25 | 100% | 0 |
+| keka | 642 | 800 | 80% | 2 | 2 | 100% | 0 |
+| taleobe | 306 | 319 | 96% | 9 | 8 | 89% | 0 |
+| jobscore | 238 | 291 | 82% | 0 | 0 | – | 0 |
+| avature | 85 | 1,828 | 5% | 12 | 12 | 100% | 0 |
+| pageup | 134 | 4,590 | 3% | 3 | 3 | 100% | 0 |
+| radancy | 32 | 32 | 100% | 0 | 0 | – | 0 |
+| oleeo | 133 | 4,522 | 3% | 7 | 7 | 100% | 0 |
 | jobtrain | 0 | 0 | – | 0 | 0 | – | 0 |
-| varbi | 211 | 11,079 | 2% | 3 | 1 | 33% | 0 |
+| varbi | 219 | 11,937 | 2% | 3 | 1 | 33% | 0 |
 | reachmee | 6 | 6 | 100% | 6 | 0 | 0% | 0 |
-| jobylon | 35 | 333 | 11% | 1 | 1 | 100% | 0 |
-| homerun | 521 | 67,991 | 1% | 2 | 1 | 50% | 0 |
-| emply | 45 | 497 | 9% | 3 | 1 | 33% | 0 |
+| jobylon | 41 | 451 | 9% | 1 | 1 | 100% | 0 |
+| homerun | 528 | 69,829 | 1% | 2 | 1 | 50% | 0 |
+| emply | 56 | 772 | 7% | 3 | 1 | 33% | 0 |
 | bullhorn | 0 | 0 | – | 0 | 0 | – | 0 |
-| hrmos | 1,366 | 462,747 | 0% | 43 | 36 | 84% | 0 |
-| herp | 867 | 185,982 | 0% | 9 | 3 | 33% | 0 |
-| engage | 20,451 | 104,535,292 | 0% | 7 | 3 | 43% | 0 |
-| **All** | 253,479 | 107,249,346 | 0% | 2486 | 2005 | 81% | 6,248 |
+| hrmos | 1,480 | 546,493 | 0% | 43 | 40 | 93% | 0 |
+| herp | 1,011 | 253,769 | 0% | 9 | 4 | 44% | 0 |
+| engage | 31,507 | 248,133,384 | 0% | 7 | 3 | 43% | 0 |
+| **All** | 267,513 | 250,981,909 | 0% | 2486 | 2031 | 82% | 6,185 |
 
 ### Which URL source carries its weight (live + dormant boards)
 
 | Source family | Boards | Only this source |
 |---|---|---|
-| freehire | 123,138 | 45,712 |
-| commoncrawl | 93,860 | 30,984 |
-| kalil | 123,791 | 24,232 |
-| wayback | 78,369 | 17,974 |
-| latmay | 51,279 | 13,132 |
-| openingsmcp | 34,375 | 977 |
-| feeds | 144 | 5 |
+| commoncrawl | 116,316 | 45,249 |
+| freehire | 123,052 | 43,987 |
+| kalil | 123,667 | 23,074 |
+| wayback | 79,379 | 17,398 |
+| latmay | 51,146 | 12,910 |
+| openingsmcp | 34,369 | 966 |
+| feeds | 150 | 6 |
 | lastround | 9,236 | 5 |
-| cryptojobs | 333 | 1 |
+| cryptojobs | 340 | 1 |
 | openjobsdata | 366 | 1 |
 | jobseek | 3,388 | 0 |
-| openroles | 10,474 | 0 |
+| openroles | 10,375 | 0 |
 | outscal | 836 | 0 |
 
 # Coverage of must-have companies
 
-Seed list: 315 companies (scripts/catalog/seeds/industries.json). Resolved 2026-11-23.
+Seed list: 315 companies (scripts/catalog/seeds/industries.json). Resolved 2026-11-30.
 
 **Trackable** = on a hiring system we scan today. **Not scannable** = board found on a system we don't scan yet. **Custom site** = careers page with no board we can read (hint: which system its pages mention).
 
@@ -118,7 +118,7 @@ Seed list: 315 companies (scripts/catalog/seeds/industries.json). Resolved 2026-
 
 | Hiring system | Seed boards found | Seed sites mentioning it | Directory companies on it | Seed companies |
 |---|---|---|---|---|
-| comeet | 1 | 0 | 723 | Rapyd |
+| comeet | 1 | 0 | 729 | Rapyd |
 
 ## Not trackable yet
 

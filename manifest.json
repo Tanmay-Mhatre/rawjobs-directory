@@ -1,16 +1,16 @@
 {
-  "version": "20261207T145920Z",
-  "generated_at": "2026-12-07T14:59:20.726Z",
-  "companies": 274576,
-  "indexed": 28239,
+  "version": "20261214T155107Z",
+  "generated_at": "2026-12-14T15:51:07.826Z",
+  "companies": 269278,
+  "indexed": 28247,
   "files": {
     "directory.json.gz": {
-      "sha256": "4fc2f1ec1ef0109a7108a0a6937d8bc8cbe6cd3843b97aaa009969d38e068c3f",
-      "bytes": 8365415
+      "sha256": "c2bf319a30aff9f38d67f3135d96c622a3633dc12a33b4902e4292e02044d5e8",
+      "bytes": 8256714
     },
     "index.json.gz": {
-      "sha256": "8044b5a2da080a16ad6cec97f14f24db10a977e828c890e0d1a615b4a866ad61",
-      "bytes": 8326513
+      "sha256": "307bb3b8f2652095f0ae65e57175be25bde71250d9c79235cec227a32f195dbd",
+      "bytes": 8278999
     }
   }
 }

@@ -8,39 +8,39 @@ Independent sample: 18,075 Wikidata companies resolved, 2983 on a system the dir
 
 | Hiring system | Ours (live + dormant) | Estimate | Ours / estimate | Sample boards | Already had | Sample coverage | Listed only by restricted sources |
 |---|---|---|---|---|---|---|---|
-| greenhouse | 10,019 | 10,632 | 94% | 192 | 189 | 98% | 145 |
-| lever | 2,918 | 2,976 | 98% | 42 | 42 | 100% | 46 |
-| ashby | 5,081 | 5,292 | 96% | 42 | 42 | 100% | 143 |
-| smartrecruiters | 13,347 | 13,778 | 97% | 47 | 46 | 98% | 0 |
-| workday | 8,492 | 8,945 | 95% | 785 | 781 | 99% | 114 |
-| workable | 15,865 | 28,562 | 56% | 35 | 35 | 100% | 0 |
-| recruitee | 4,836 | 5,494 | 88% | 19 | 17 | 89% | 0 |
+| greenhouse | 10,097 | 10,748 | 94% | 192 | 190 | 99% | 153 |
+| lever | 2,918 | 2,975 | 98% | 42 | 42 | 100% | 46 |
+| ashby | 5,150 | 5,381 | 96% | 42 | 42 | 100% | 133 |
+| smartrecruiters | 13,353 | 13,781 | 97% | 47 | 47 | 100% | 0 |
+| workday | 8,509 | 8,937 | 95% | 785 | 782 | 100% | 111 |
+| workable | 15,985 | 28,191 | 57% | 35 | 35 | 100% | 0 |
+| recruitee | 4,846 | 5,524 | 88% | 19 | 17 | 89% | 0 |
 | personio | 5,599 | 5,797 | 97% | 13 | 13 | 100% | 0 |
-| bamboohr | 18,652 | 20,599 | 91% | 37 | 37 | 100% | 0 |
-| breezy | 6,433 | 8,604 | 75% | 15 | 15 | 100% | 0 |
-| successfactors | 2,549 | 3,310 | 77% | 347 | 98 | 28% | 0 |
-| teamtailor | 7,234 | 12,511 | 58% | 118 | 67 | 57% | 0 |
-| comeet | 729 | 787 | 93% | 14 | 14 | 100% | 0 |
-| oracle | 1,388 | 1,455 | 95% | 177 | 175 | 99% | 0 |
-| icims | 4,517 | 5,360 | 84% | 93 | 83 | 89% | 0 |
+| bamboohr | 18,656 | 20,605 | 91% | 37 | 37 | 100% | 0 |
+| breezy | 6,434 | 8,607 | 75% | 15 | 15 | 100% | 0 |
+| successfactors | 2,581 | 3,381 | 76% | 347 | 113 | 33% | 0 |
+| teamtailor | 7,235 | 12,523 | 58% | 118 | 68 | 58% | 0 |
+| comeet | 737 | 793 | 93% | 14 | 14 | 100% | 0 |
+| oracle | 1,388 | 1,456 | 95% | 177 | 175 | 99% | 0 |
+| icims | 4,517 | 5,364 | 84% | 93 | 83 | 89% | 0 |
 | taleo | 625 | 695 | 90% | 16 | 16 | 100% | 0 |
-| jobvite | 2,726 | 3,827 | 71% | 14 | 14 | 100% | 0 |
-| pinpoint | 2,210 | 2,406 | 92% | 11 | 10 | 91% | 0 |
-| rippling | 3,474 | 4,076 | 85% | 12 | 12 | 100% | 0 |
-| jazzhr | 8,172 | 9,161 | 89% | 18 | 18 | 100% | 0 |
+| jobvite | 2,729 | 3,832 | 71% | 14 | 14 | 100% | 0 |
+| pinpoint | 2,159 | 2,928 | 74% | 11 | 11 | 100% | 0 |
+| rippling | 3,474 | 4,052 | 86% | 12 | 12 | 100% | 0 |
+| jazzhr | 8,173 | 9,163 | 89% | 18 | 18 | 100% | 0 |
 | zoho | 3,922 | 19,536 | 20% | 4 | 3 | 75% | 0 |
 | hibob | 542 | 660 | 82% | 13 | 8 | 62% | 0 |
 | freshteam | 715 | 1,753 | 41% | 0 | 0 | – | 0 |
-| join | 22,969 | 31,847 | 72% | 0 | 0 | – | 0 |
-| paylocity | 16,912 | 20,449 | 83% | 29 | 29 | 100% | 0 |
+| join | 22,969 | 31,867 | 72% | 0 | 0 | – | 0 |
+| paylocity | 16,913 | 20,441 | 83% | 29 | 29 | 100% | 0 |
 | paycom | 11,092 | 15,245 | 73% | 10 | 9 | 90% | 0 |
 | hireology | 5,227 | 11,688 | 45% | 0 | 0 | – | 0 |
 | ukg | 3,402 | 4,141 | 82% | 77 | 76 | 99% | 0 |
 | eightfold | 152 | 233 | 65% | 21 | 21 | 100% | 0 |
-| phenom | 352 | 591 | 60% | 0 | 0 | – | 0 |
+| phenom | 353 | 593 | 60% | 0 | 0 | – | 0 |
 | careerplug | 7,715 | 49,813 | 15% | 5 | 5 | 100% | 0 |
 | dayforce | 1,960 | 2,124 | 92% | 28 | 28 | 100% | 0 |
-| adp | 14,056 | 23,934 | 59% | 68 | 62 | 91% | 0 |
+| adp | 14,058 | 23,905 | 59% | 68 | 63 | 93% | 0 |
 | applicantpro | 6,328 | 14,109 | 45% | 14 | 14 | 100% | 0 |
 | paycor | 2,451 | 301,108 | 1% | 9 | 7 | 78% | 0 |
 | hiringthing | 1,509 | 16,110 | 9% | 2 | 0 | 0% | 0 |
@@ -51,8 +51,8 @@ Independent sample: 18,075 Wikidata companies resolved, 2983 on a system the dir
 | hrmdirect | 1,394 | 3,656 | 38% | 6 | 6 | 100% | 0 |
 | softgarden | 1,314 | 4,551 | 29% | 14 | 9 | 64% | 0 |
 | cornerstone | 589 | 626 | 94% | 25 | 25 | 100% | 0 |
-| keka | 642 | 800 | 80% | 2 | 2 | 100% | 0 |
-| taleobe | 339 | 343 | 99% | 9 | 9 | 100% | 0 |
+| keka | 751 | 994 | 76% | 2 | 2 | 100% | 0 |
+| taleobe | 373 | 389 | 96% | 9 | 9 | 100% | 0 |
 | jobscore | 238 | 291 | 82% | 0 | 0 | – | 0 |
 | avature | 88 | 106 | 83% | 12 | 12 | 100% | 0 |
 | pageup | 134 | 4,590 | 3% | 3 | 3 | 100% | 0 |
@@ -67,30 +67,30 @@ Independent sample: 18,075 Wikidata companies resolved, 2983 on a system the dir
 | bullhorn | 0 | 0 | – | 0 | 0 | – | 0 |
 | hrmos | 1,480 | 546,493 | 0% | 43 | 40 | 93% | 0 |
 | herp | 1,011 | 253,769 | 0% | 10 | 5 | 50% | 0 |
-| engage | 31,498 | 247,991,634 | 0% | 7 | 3 | 43% | 0 |
-| **All** | 269,278 | 249,576,485 | 0% | 2497 | 2124 | 85% | 448 |
+| engage | 31,487 | 247,818,439 | 0% | 7 | 3 | 43% | 0 |
+| **All** | 269,713 | 249,403,981 | 0% | 2497 | 2145 | 86% | 443 |
 
 ### Which URL source carries its weight (live + dormant boards)
 
 | Source family | Boards | Only this source |
 |---|---|---|
-| freehire | 123,038 | 41,802 |
-| commoncrawl | 116,359 | 41,430 |
-| latmay | 92,328 | 24,427 |
-| kalil | 118,149 | 15,539 |
-| wayback | 77,787 | 12,554 |
-| openingsmcp | 34,365 | 873 |
+| commoncrawl | 117,763 | 41,690 |
+| freehire | 123,037 | 41,684 |
+| latmay | 92,358 | 24,915 |
+| kalil | 117,812 | 15,604 |
+| wayback | 77,813 | 12,392 |
+| openingsmcp | 34,362 | 878 |
 | lastround | 9,236 | 10 |
-| feeds | 195 | 8 |
-| cryptojobs | 344 | 1 |
+| feeds | 200 | 8 |
+| cryptojobs | 361 | 1 |
 | openjobsdata | 366 | 1 |
-| jobseek | 3,400 | 0 |
-| openroles | 10,442 | 0 |
+| jobseek | 3,405 | 0 |
+| openroles | 10,359 | 0 |
 | outscal | 836 | 0 |
 
 # Coverage of must-have companies
 
-Seed list: 315 companies (scripts/catalog/seeds/industries.json). Resolved 2026-12-14.
+Seed list: 315 companies (scripts/catalog/seeds/industries.json). Resolved 2026-12-21.
 
 **Trackable** = on a hiring system we scan today. **Not scannable** = board found on a system we don't scan yet. **Custom site** = careers page with no board we can read (hint: which system its pages mention).
 
@@ -98,7 +98,7 @@ Seed list: 315 companies (scripts/catalog/seeds/industries.json). Resolved 2026-
 
 | Industry | Seeds | trackable | not scannable | custom site | not found | unreachable | Trackable % |
 |---|---|---|---|---|---|---|---|
-| Crypto & Web3 | 202 | 147 | 0 | 24 | 22 | 9 | 73% |
+| Crypto & Web3 | 202 | 146 | 0 | 25 | 22 | 9 | 72% |
 | Brokerage, CFD & FX | 43 | 31 | 0 | 8 | 2 | 2 | 72% |
 | Fintech (general) | 29 | 28 | 0 | 0 | 0 | 1 | 97% |
 | Crypto exchange | 21 | 12 | 0 | 4 | 5 | 0 | 57% |
@@ -112,13 +112,13 @@ Seed list: 315 companies (scripts/catalog/seeds/industries.json). Resolved 2026-
 | Market making & prop trading | 4 | 3 | 0 | 1 | 0 | 0 | 75% |
 | Regtech & financial crime | 2 | 1 | 0 | 0 | 0 | 1 | 50% |
 | Lending & BNPL | 2 | 2 | 0 | 0 | 0 | 0 | 100% |
-| **All** | 315 | 228 | 1 | 41 | 28 | 17 | 72% |
+| **All** | 315 | 227 | 1 | 42 | 28 | 17 | 72% |
 
 ## Next connectors (by seed companies they would unlock)
 
 | Hiring system | Seed boards found | Seed sites mentioning it | Directory companies on it | Seed companies |
 |---|---|---|---|---|
-| comeet | 1 | 0 | 729 | Rapyd |
+| comeet | 1 | 0 | 737 | Rapyd |
 
 ## Not trackable yet
 
@@ -127,6 +127,7 @@ Seed list: 315 companies (scripts/catalog/seeds/industries.json). Resolved 2026-
 | Artemisanalytics | crypto | custom site | https://about.artemis.ai/careers |
 | B2Broker | trading-tech, brokerage, crypto | custom site | https://b2broker.com/careers/ |
 | Baraka | brokerage, wealth | custom site | https://getbaraka.com/careers |
+| Base | crypto | custom site | https://www.base.org/jobs |
 | Biconomy | crypto | custom site | https://www.biconomy.io/careers |
 | BitcoinSuisse | crypto | custom site | https://bitcoinsuisse.com/careers |
 | Bitstamp | crypto, crypto-exchange | custom site | https://www.bitstamp.net/careers |
